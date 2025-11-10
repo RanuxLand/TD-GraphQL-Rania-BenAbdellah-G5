@@ -1,8 +1,8 @@
-package org.sid.tpgraphql.controller;
+package org.sid.tpgraphql.controllers;
 
-import org.sid.tpgraphql.Centre;
-import org.sid.tpgraphql.Etudiant;
-import org.sid.tpgraphql.dto.EtudiantDTO;
+import org.sid.tpgraphql.model.Centre;
+import org.sid.tpgraphql.model.Etudiant;
+import org.sid.tpgraphql.dtos.EtudiantDTO;
 import org.sid.tpgraphql.repositories.CentreRepository;
 import org.sid.tpgraphql.repositories.EtudiantRepository;
 import org.springframework.beans.factory.annotation.Autowired;

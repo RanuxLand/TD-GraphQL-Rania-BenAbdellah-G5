@@ -1,6 +1,6 @@
-package org.sid.tpgraphql.dto;
+package org.sid.tpgraphql.dtos;
 
-import org.sid.tpgraphql.Genre;
+import org.sid.tpgraphql.enums.Genre;
 
 public record EtudiantDTO (
         String nom,

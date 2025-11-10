@@ -1,4 +1,4 @@
-package org.sid.tpgraphql;
+package org.sid.tpgraphql.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -6,7 +6,9 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.antlr.v4.runtime.misc.NotNull;
-import org.springframework.data.annotation.Id;
+import org.sid.tpgraphql.enums.Genre;
+import jakarta.persistence.Id;
+
 
 @Entity
 @Data

@@ -1,4 +1,4 @@
-package org.sid.tpgraphql;
+package org.sid.tpgraphql.enums;
 
 public enum Genre {
     Homme ,
